@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="logo">Music Search</h1>
+      <p class="subtitle">iTunes Search API で音楽を探そう</p>
+      <form class="search-form" id="searchForm">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="曲名・アーティスト名を入力..."
+          autocomplete="off"
+        >
+        <button type="submit" class="search-btn">検索</button>
+      </form>
+    </header>
+
+    <main class="main">
+      <div id="status" class="status"></div>
+      <div id="results" class="results"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
